@@ -201,7 +201,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 4
 --- !u!212 &131945947
 SpriteRenderer:
   serializedVersion: 2
@@ -251,7 +251,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: 43b11d376baa7484dbaabe84b17749e4, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 22f101e1b9c4d2c4fa75b54ba223855a, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -736,6 +736,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CameraControl
   _Player: {fileID: 131945948}
   _Offset: {x: 0, y: 0, z: -10}
+  _FollowSpeed: 3
 --- !u!1 &555033340
 GameObject:
   m_ObjectHideFlags: 0
