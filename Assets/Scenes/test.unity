@@ -234,7 +234,7 @@ Transform:
   m_GameObject: {fileID: 131945944}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -7.96, y: -1.01, z: 0}
+  m_LocalPosition: {x: -4.88, y: -2, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -254,11 +254,16 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::player
   _rigidBody: {fileID: 131945946}
   _Speed: 5
+  _Acceleration: 50
+  _Deceleration: 65
   _JumpForce: 15
-  _GroundDistance: 0.7
+  _JumpCutMultiplier: 0.5
+  _FallMultiplier: 1.8
   _GroundLayer:
     serializedVersion: 2
     m_Bits: 1
+  _CoyoteTime: 0.12
+  _JumpBufferTime: 0.69
 --- !u!58 &131945950
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -294,7 +299,7 @@ CircleCollider2D:
   m_CompositeOperation: 0
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
-  m_Radius: 2.595
+  m_Radius: 0.5
 --- !u!1 &160079868
 GameObject:
   m_ObjectHideFlags: 0
@@ -1007,7 +1012,7 @@ Transform:
   m_GameObject: {fileID: 555033340}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 2.31, y: -2.62, z: 0}
+  m_LocalPosition: {x: 3.24, y: -0.86, z: 0}
   m_LocalScale: {x: 4.6856256, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1099,7 +1104,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -0.499, y: -0.2215, z: 1}
-  m_LocalScale: {x: 20, y: 1, z: 1}
+  m_LocalScale: {x: 20, y: 7.2620625, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
