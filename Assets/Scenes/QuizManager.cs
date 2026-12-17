@@ -59,7 +59,7 @@ public class QuizManager : MonoBehaviour
         {
             quizPanel.SetActive(false);
             endPanel.SetActive(true);
-            endText.text = (score * 2 >= total ? "Gagné !" : "Perdu...") + "\nScore : " + score + " / " + total;
+            endText.text = (score * 2 >= total ? "Gagné !" : "GAME OVER...") + "\nScore : " + score + " / " + total;
             return;
         }
 
@@ -70,7 +70,7 @@ public class QuizManager : MonoBehaviour
 
     }
 
-    public void Recommencer()
+    public void Replay()
     {
         UnityEngine.SceneManagement.SceneManager.LoadScene("test_KDM 1");
     }
