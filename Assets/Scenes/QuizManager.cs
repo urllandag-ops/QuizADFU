@@ -72,7 +72,7 @@ public class QuizManager : MonoBehaviour
 
     public void Recommencer()
     {
-        UnityEngine.SceneManagement.SceneManager.LoadScene("test_KDM");
+        UnityEngine.SceneManagement.SceneManager.LoadScene("test_KDM 1");
     }
 }
 

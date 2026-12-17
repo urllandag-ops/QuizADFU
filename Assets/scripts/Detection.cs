@@ -2,9 +2,15 @@ using UnityEngine;
 
 public class Detection : MonoBehaviour
 {
+    [SerializeField] private  GameObject _quiz;
+    [SerializeField] private GameObject _platforme;
+
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        Debug.Log("Touché !");
-        UnityEngine.SceneManagement.SceneManager.LoadScene("test assya");
+        _quiz.SetActive(true);
+        _platforme.SetActive(false);
     }
+
+
+
 }
